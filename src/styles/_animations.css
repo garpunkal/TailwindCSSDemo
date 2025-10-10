@@ -1,0 +1,17 @@
+@keyframes fade-in {
+	0% {
+		background-color: transparent;
+	}
+	100% {
+		background-color: var(--color-red-300);
+	}
+}
+
+@keyframes fade-out {
+	0% {
+		background-color: var(--color-red-300);
+	}
+	100% {
+		background-color: transparent;
+	}
+}

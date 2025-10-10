@@ -1,0 +1,34 @@
+@theme { 
+    --font-sans: "Roboto", Arial, sans-serif;
+	--font-heading: "Roboto", Arial, sans-serif;
+	
+	--color-*: initial;
+
+	--color-white: white;
+	--color-black: black;
+	--color-blue: #5a83b4;
+	--color-light-gray: #efefef;
+	--color-subtle-gray: #dddddd;	
+	--color-gray: #f7f5f6;
+	--color-mid-gray: #9f9f9f;
+	--color-mider-gray: #e2e5e7;
+	--color-dark-gray: #333333;
+	--color-darker-gray: #54575a;
+	--color-red: #990000;
+	--color-green: #50ac33;
+	--color-green-dark: #3e8527;
+
+	--color-focus: #0050c8;
+	--color-focus-visible: #0078d7;
+
+	--breakpoint-sm: 375px;
+	--breakpoint-md: 768px;
+	--breakpoint-lg: 1024px;
+	--breakpoint-xl: 1280px;
+
+	--animate-fade-in: fade-in 1s ease-in-out forwards;
+	--animate-fade-out: fade-out 1s ease-in-out forwards;
+
+
+
+}

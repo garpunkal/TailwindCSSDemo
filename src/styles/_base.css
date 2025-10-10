@@ -1,0 +1,66 @@
+@layer base {
+	body {
+		@apply p-4;
+	}
+
+	h1 {
+		@apply text-dark-gray text-[32px] font-heading mb-6;
+	}
+	h2,
+	h2 {
+		@apply text-dark-gray text-base font-heading mb-4 font-bold;
+	}
+	h3,
+	h3 {
+		@apply text-dark-gray text-base font-heading mb-2 ;
+	}
+	h4,
+	h4 {
+		@apply text-dark-gray text-sm font-heading mb-2;
+	}
+	a,
+	a {
+		@apply text-green font-bold;
+
+		&:hover {
+			@apply underline;
+		}
+	}
+	p,
+	p {
+		@apply mb-2;
+	}
+
+	a:focus,
+	a:focus,
+	button:focus,
+	button:focus,
+	input:focus,
+	input:focus,
+	select:focus,
+	select:focus,
+	textarea:focus,
+	textarea:focus {
+		@apply outline-offset-2;
+		outline: 2px solid #0050c8;
+	}
+
+	a:focus:not(:focus-visible),
+	a:focus:not(:focus-visible),
+	button:focus:not(:focus-visible),
+	button:focus:not(:focus-visible),
+	input:focus:not(:focus-visible),
+	input:focus:not(:focus-visible),
+	select:focus:not(:focus-visible),
+	select:focus:not(:focus-visible),
+	textarea:focus:not(:focus-visible),
+	textarea:focus:not(:focus-visible) {
+		outline: none;
+	}
+
+	.sr-only,
+	.sr-only {
+		@apply absolute w-px h-px overflow-hidden whitespace-nowrap -m-px !p-0 border-0;
+		clip: rect(0, 0, 0, 0);
+	}
+}
